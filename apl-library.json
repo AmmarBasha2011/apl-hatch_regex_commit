@@ -1,20 +1,20 @@
 {
-  "name": "hatch_regex_commit",
-  "package": "hatch-regex-commit",
-  "version": "1.0.0",
-  "title": "مكتبة hatch_regex_commit — مكتبة hatch_regex_commit للغة APL للغة APL",
-  "description": "مكتبة hatch_regex_commit للغة APL. كلمات عربية للغة APL تلف حزمة hatch_regex_commit.",
-  "entry": "hatch_regex_commit_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "hatch-regex-commit"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "hatch_regex_commit"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-hatch_regex_commit"
+ "name": "hatch_regex_commit",
+ "package": "hatch-regex-commit",
+ "version": "1.0.0",
+ "title": "مكتبة hatch_regex_commit للغة APL",
+ "description": "مكتبة hatch_regex_commit للغة APL. كلمات عربية للغة APL تلف حزمة hatch_regex_commit.",
+ "entry": "hatch_regex_commit_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "hatch-regex-commit"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "hatch_regex_commit"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-hatch_regex_commit"
 }
